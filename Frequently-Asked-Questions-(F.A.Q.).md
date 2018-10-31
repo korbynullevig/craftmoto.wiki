@@ -18,7 +18,7 @@ This FAQ is actually focused on the **1.0.747**. Each versions of Craftmoto have
 
 **Q. Some of my files aren't well readed by the plugin, but I well configured them, how can i fix this ?**
 
-- If you are using the default notepad of your PC, you may using notepad++ wich is free, some characters aren't well readed without a software made for configs.
+- If you are using the default notepad of your PC, you may using [Notepad++](https://notepad-plus-plus.org/download/) wich is free, some characters aren't well readed without a software made for configs.
 - After, verify if your files is on a .yml AND if they are into UTF-8. 
 - Don't use accent on the config.yml, it can result to an error message in the logs.
 
