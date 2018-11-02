@@ -14,7 +14,7 @@ This FAQ is actually focused on the **1.0.747**. Each versions of Craftmoto have
 - Verify your logs on server starting. If you see the message "_This copy of Craftmoto has exceeded its license limitation."
 - It is normal: you are using Craftmoto on two servers or more at the same time and Teeepeee made this plugin for one server per buyer, you can ask him for remove the limit. 
 - You can stop your servers with craftmoto, restart both without the plugin and re-add CM on one after a restart.
-- Please contact TeeePeee if you think this is an error.
+- If this message keep sending after this, just wait few minutes.
 
 **Q. Some of my files aren't well readed by the plugin, but I well configured them, how can i fix this ?**
 
