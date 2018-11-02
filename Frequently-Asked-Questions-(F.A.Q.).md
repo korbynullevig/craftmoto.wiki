@@ -1,4 +1,4 @@
-This FAQ is actually focused on the **1.0.747**. Each versions of Craftmoto have differencie
+This FAQ is actually focused on the **1.0.747**. Each versions of Craftmoto have differencies.
 
 
 **Q. Why Craftmoto wont work anymore into 8 ?**
