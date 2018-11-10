@@ -30,7 +30,7 @@ We will be covering these features from craftmoto in full detail:
 
 * Adjust turning sensitivity
 
-* Setting up fuel
+* [Setting Up Fuel (Optional)](https://github.com/korbynullevig/craftmoto/wiki/Setting-Up-Fuel)
 
 * Editting the inventory
 
