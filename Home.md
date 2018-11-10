@@ -10,7 +10,7 @@
 
 We will be covering these features from craftmoto in full detail:
 
-* How to import models to make them visible inside Minecraft
+* [Import minecraft Models to make them visible](https://github.com/korbynullevig/craftmoto/wiki/Importing-Models)
 
 * How to assign models as a Craftmoto vehicle
 
