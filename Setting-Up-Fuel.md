@@ -5,6 +5,29 @@ Fuel system is a way to make your vehicles more realistic or making some restric
 * `<char>` Is only one character, but it can be a number, letter or UTF-8 character.
 * `<string>` some characters. On this config size, you may **NOT** use UTF-8 character.
 
+Example here.
+```yaml
+fuel:
+  item: ## The item to use as fuel. Leave empty or delete to not use fuel.
+    ==: org.bukkit.inventory.ItemStack
+    type: COAL
+  burn_time: 1200 ## Burn time in ticks.
+  show_status:
+    enabled: false ## Whether or not to periodically show the fuel level in the action bar.
+    period: 200 ## If enabled, show fuel level every X ticks (20 ticks per second).
+    character: ':' ## The character to use as the fuel indicator.
+  solar_panels:
+    enabled: false ## Whether or not to use solar panels.
+    rate: 0.05 ## How fast fuel is restored (in percent per tick).
+    light: 8 ## The light level required, from 0 (full darkness) to 15 (full brightness).
+  gas_station:
+    rate: 0.5 ## How fast fuel is restored (in percent per tick).
+    offset: -0.8 ## The y-offset to search for the gas station block.
+    block: ## The block that works as a gas station. If this block is found at any seat's location (plus the offset, above), refuelling will begin.
+      ==: org.bukkit.inventory.ItemStack
+      type: COAL_BLOCK
+```
+
 You can make it for each vehicle, that's apply only to the Helmet.
 
 First, take your helmet file, and verify if your vehicle has an inventory on at least one seat. If your helmet does'nt have any seat with inventory module on spadebar / control / wasd, fuel will be ignored.
