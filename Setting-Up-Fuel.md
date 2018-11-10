@@ -5,7 +5,7 @@ Fuel system is a way to make your vehicles more realistic or making some restric
 * `<char>` Is only one character, but it can be a number, letter or UTF-8 character.
 * `<string>` some characters. On this config size, you may **NOT** use UTF-8 character.
 
-Example here.
+Example from Template.yml .
 ```yaml
 fuel:
   item: ## The item to use as fuel. Leave empty or delete to not use fuel.
