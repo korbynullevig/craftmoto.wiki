@@ -14,7 +14,7 @@ We will be covering these features from craftmoto in full detail:
 
 * How to assign models as a Craftmoto vehicle
 
-* How to set up a seat
+* [Set Up seats and actions](https://github.com/korbynullevig/craftmoto/wiki/Setting-Up-Seats-(On-working))
 
 * How to set up the permissions
 
