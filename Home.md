@@ -34,7 +34,7 @@ We will be covering these features from craftmoto in full detail:
 
 * Implementing crackshot weapons
 
-* Health of the vehicle and the damage it takes
+* [Health of Vehicle and Add-ons](https://github.com/korbynullevig/craftmoto/wiki/Health,-shield-and-regeneration.)
 
 * Setting up locks
 
