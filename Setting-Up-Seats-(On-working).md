@@ -184,11 +184,106 @@ Repeat all of this for each seat, each time you see seat<int>. If the module is 
 ```
 
 * `<string>:` Put the keyboard you want with `spacebar` , `control` , `left` or `right`. If your vehicle needs one of these keyboard to be drive (as WASD), you may not put the used keyboard as Action on the drivers seats. No problem for passengers. If a player have custom controls, no worries.
-* `seat<int>:` As usual, put only seats you want to be used for this keyboard and action. Dummy seats and not writen seats are ignored.
+* `seat<int>:` As usual, put only seats you want to be used for this keyb and action. Dummy seats and not writen seats are ignored.
 *  `action: <string>` Put the action the seat may do with the control.  You can put `horn`, `fly`, `shoot`, `data`, `vtol`, `sink`, `boost`, `dock`, `undock`and `toggle_dock`.
-* `cooldown: <int>` Put the delay in ticks (20 ticks x second). Put 0 for no delay, put -1 to make the action only once per pressing the keyboard.
+* `cooldown: <int>` Put the delay in ticks (20 ticks x second). The action keep using while you press the key with delay. Put 0 for no delay, put -1 to make the action only once, forcing player to press the key again.
+
+**ACTIONS CONFIG**
+
+* Each action have different properties, so you may do some different things for each. it isn't in a different file or section.
+
+1. **Horn**
+```yaml
+    seat<int>:
+      action: horn
+      cooldown: <int>
+```
+For Horn the config dosen't change here, but you have to config the horn in the **sound** module (A link will be placed here when this module will be writen)
+
+2. **Fly**
+
+3. **Shoot**
+
+4. **Data**
+
+5. **vtol**
+
+6. **Sink**
+
+7. **Boost**
+```yaml
+    seat<int>:
+      action: boost
+      cooldown: <int>
+      boost: <double>
+      boost_duration: <int>
+```
+* `boost: <double>` is the multiplicator of `max_acceleration` in the Move module (LINK). 1 will multiply the max_acceleration per 1, so nothing change. Put lower and the vehicle will go slowly, higher and the speed increase. If you are using the WASD int the same module, it will be affected (may be a bug because WASD use max_acceleration too)
+* `boost_duration: <int>` is how many time in ticks the boost during. (20 ticks per second) If the boost_duraction is higher than the delay of use, the boost can repeat while the key is pushed, exept on -1, you may type the key again.
+
+8. **Dock**
+
+9. **Undock**
+
+10. **Toggle Dock**
 
 
 
+**SET UP GUNS (Hooked with [Crackshot plugin](https://www.spigotmc.org/resources/crackshot-guns.48301/))**
 
+```yaml
+  gun: ## Hooks into CrackShot.
+    seat<int>:
+      gun: <string>
+      click: <left / right>
+      sneak: <true / false>
+      infinite_ammo: <true / false>
+    seat<int+1>:
+      etc...
+```
+* `gun: <string>` Must be the name of the gun in the config, like when you are using /shot get <weapon>.
+* `click: <left/right>` Select which click will shoot with the weapon.
+* `sneak: <true/false>` Does the player need to sneak for shooting or not.
+* `infinite_ammo: <true/false>` Does the weapon have infinite ammo or not.
 
+**SET UP CLAMP**
+```yaml
+  clamp:
+    seat<int>:
+      yaw:
+        left: <int>
+        right: <int>
+      pitch:
+        up: <int>
+        down: <int>
+    etc...
+```
+* `seat<int>:`Put the seat(s) you want to restrict how many degrees the passenger can turn. Doens't affect drivers seats and dummy seats, unwrited seats will be ignored.
+* `left/right/up/down <int>: For each, put the degree value into 0 to 180. An higher value allow player to turn longer in this direction. 0 forbid turning in the direction.
+
+**SET UP INVENTORIES**
+```yaml
+  inventory:
+    seat<int>:
+      size: <int>
+      title: <string>
+    etc...
+```
+* `seat<int>: You can config here every seats used with "inventory" action. You may config EACH SIT with this action.
+* `size: <int>` Put the size of the inventory. It is majored to the superior multiplicator of 9. Don't put a valu higher than 54.
+* `title: <string>` Is just the name of the inventory, like when you see "chest"  when you open one. You can use UTF-8 here.
+* *WARNING* : Vehicles inventories are bugged when you let them go into the garage: They drop all the content but this content is keeped into the vehicle, so if you don't want duplication risk with this item, you may diable one of these two modules.
+
+**SET UP UNDERWATER**
+```yaml
+    breathing:
+      seat<int>: <true/false>
+      etc... 
+    night_vision:
+      seat<int>: <true/false>
+      etc...
+```
+
+* `seat<int>: <true/false>`whether or not if player can breath underwater or get night_vision effect.
+
+**YOU HAVE FINISHED WITH THIS CONFIG !**
