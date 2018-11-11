@@ -185,7 +185,7 @@ Repeat all of this for each seat, each time you see seat<int>. If the module is 
 
 * `<string>:` Put the keyboard you want with `spacebar` , `control` , `left` or `right`. If your vehicle needs one of these keyboard to be drive (as WASD), you may not put the used keyboard as Action on the drivers seats. No problem for passengers. If a player have custom controls, no worries.
 * `seat<int>:` As usual, put only seats you want to be used for this keyb and action. Dummy seats and not writen seats are ignored.
-*  `action: <string>` Put the action the seat may do with the control.  You can put `horn`, `fly`, `shoot`, `data`, `vtol`, `sink`, `boost`, `dock`, `undock`and `toggle_dock`.
+*  `action: <string>` Put the action the seat may do with the control.  You can put `horn`, ìnventory`, `fly`, `shoot`, `data`, `vtol`, `sink`, `boost`, `dock`, `undock`and `toggle_dock`.
 * `cooldown: <int>` Put the delay in ticks (20 ticks x second). The action keep using while you press the key with delay. Put 0 for no delay, put -1 to make the action only once, forcing player to press the key again.
 
 **ACTIONS CONFIG**
@@ -198,19 +198,27 @@ Repeat all of this for each seat, each time you see seat<int>. If the module is 
       action: horn
       cooldown: <int>
 ```
-For Horn the config dosen't change here, but you have to config the horn in the **sound** module (A link will be placed here when this module will be writen)
+For Horn the config doesn't change here, but you have to config the horn in the **sound** module (A link will be placed here when this module will be writen)
 
-2. **Fly**
+2. **Inventory**
+```yaml
+    seat<int>:
+      action: inventory
+      cooldown: <int>
+```
+For Horn the config doesn't change here, but you have to config the inventory in the inventoy module in this page.)
 
-3. **Shoot**
+3. **Fly**
 
-4. **Data**
+4. **Shoot**
 
-5. **vtol**
+5. **Data**
 
-6. **Sink**
+6. **vtol**
 
-7. **Boost**
+7. **Sink**
+
+8. **Boost**
 ```yaml
     seat<int>:
       action: boost
