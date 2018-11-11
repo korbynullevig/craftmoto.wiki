@@ -1,10 +1,14 @@
 Here you can determinate the number of seats, their actions, utility, placement, and some cool things. It is a really big part for a fully custom vehicle, so be attentive, patient, and don't hesitate to try some things.
 
+**IT IS ONLY WORKS ON HELMETS.**
+
 * `<int>` Is a number, as 1, 10, 6487 . Don't put negative value if it isn't writed. X.0 isn't a int.
 * `<double>` Is a decimal number, as 0.7 or 0.0 . Don't put negative value if it isn't writed. Int can be used too.
 * `<char>` Is only one character, but it can be a number, letter or UTF-8 character.
 * `<string>` some characters. On this config size, you may **NOT** use UTF-8 character.
 
+
+This is an example in the Template.yml.
 ```yaml
 seats:
   amount: 3 ## How many (in addition to the driver's seat).
@@ -165,4 +169,26 @@ Repeat all of this for each seat, each time you see seat<int>. If the module is 
 
 **You have finished the basic seat config. BUT ! You can continue this page for special things for seats.**
 
-**TO BE CONTINUED...**
+**SET UP ACTIONS**
+
+* You can use 
+* If you want to put spacebar and control on the vehicle, just do what you want with spacebar, and do the same with control (with other actions and seats, obviously).
+
+```yaml
+  <string>:
+    seat<int>:
+      action: <string>
+      cooldown: <int>
+    seat<int+1>:
+      etc...
+```
+
+* `<string>:` Put the keyboard you want with `spacebar` , `control` , `left` or `right`. If your vehicle needs one of these keyboard to be drive (as WASD), you may not put the used keyboard as Action on the drivers seats. No problem for passengers. If a player have custom controls, no worries.
+* `seat<int>:` As usual, put only seats you want to be used for this keyboard and action. Dummy seats and not writen seats are ignored.
+*  `action: <string>` Put the action the seat may do with the control.  You can put `horn`, `fly`, `shoot`, `data`, `vtol`, `sink`, `boost`, `dock`, `undock`and `toggle_dock`.
+* `cooldown: <int>` Put the delay in ticks (20 ticks x second). Put 0 for no delay, put -1 to make the action only once per pressing the keyboard.
+
+
+
+
+
