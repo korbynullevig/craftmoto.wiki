@@ -14,7 +14,7 @@ We will be covering these features from craftmoto in full detail:
 
 * How to assign models as a Craftmoto vehicle
 
-* [Set Up seats and actions](https://github.com/korbynullevig/craftmoto/wiki/Setting-Up-Seats-(On-working))
+* [Set up seats and actions](https://github.com/korbynullevig/craftmoto/wiki/Setting-Up-Seats-(On-working))
 
 * How to set up the permissions
 
@@ -31,8 +31,6 @@ We will be covering these features from craftmoto in full detail:
 * Adjust turning sensitivity
 
 * [Setting Up Fuel (Optional)](https://github.com/korbynullevig/craftmoto/wiki/Setting-Up-Fuel)
-
-* Editting the inventory
 
 * Implementing crackshot weapons
 
