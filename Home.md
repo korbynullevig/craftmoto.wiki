@@ -26,13 +26,9 @@ We will be covering these features from craftmoto in full detail:
 
 * Adjusting forms of friction a vehicle has to deal with
 
-* Locking the angles the player can look at inside the vehicle.
-
 * Adjust turning sensitivity
 
 * [Setting Up Fuel (Optional)](https://github.com/korbynullevig/craftmoto/wiki/Setting-Up-Fuel)
-
-* Implementing crackshot weapons
 
 * [Health of Vehicle and Add-ons](https://github.com/korbynullevig/craftmoto/wiki/Health,-shield-and-regeneration.)
 
