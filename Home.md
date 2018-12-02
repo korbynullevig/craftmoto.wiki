@@ -18,15 +18,7 @@ We will be covering these features from craftmoto in full detail:
 
 * How to set up the permissions
 
-* How to set up the surface the vehicle moves on
-
-* The speed of the vehicle in general
-
-* The acceleration of the vehicle
-
-* Adjusting forms of friction a vehicle has to deal with
-
-* Adjust turning sensitivity
+* [Setup your vehicle moves](https://github.com/korbynullevig/craftmoto/wiki/Setup-your-vehicle-moves)
 
 * [Setting Up Fuel (Optional)](https://github.com/korbynullevig/craftmoto/wiki/Setting-Up-Fuel)
 
