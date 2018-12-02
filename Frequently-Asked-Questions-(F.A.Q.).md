@@ -30,3 +30,11 @@ This FAQ is actually focused on the **1.0.747**. Each versions of Craftmoto have
 **Q. Where is the ressourcepack of Craftmoto ?**
 
 - In your craftmoto folder, you have two .zip files : they are the two basics ressourcepacks. If you want do your own ressource pack for Craftmoto, follow [this guide](https://github.com/korbynullevig/craftmoto/wiki/Importing-Models).
+
+**Q. Can we pickup a vehicle from ground to our inventory ?**
+
+- No. The only inventory possible when you pickup a vehicle is the garage, by using `/vgarage`. When you click on the vehicle in garage, it gonna spawn at your feet or his latest location, depending of the main config.
+
+**Q. Does lock system is functional ?**
+
+- No, it seems bugged on this version.
